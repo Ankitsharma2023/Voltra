@@ -1,20 +1,96 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/src/assets/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
-    
-    <meta name="description" content="India's Most Advanced Lithium Battery – Powering the Future with Innovation, Efficiency, and Reliability.">
+    <meta name="theme-color" content="#0C33F2" />
 
-    <meta property="og:title" content="Voltra Energy" />
-    <meta property="og:description" content="India's Most Advanced Lithium Battery – Powering the Future with Innovation, Efficiency, and Reliability." />
-    <meta property="og:url" content="https://voltra.in" />
-    <meta property="og:image" content="https://voltra.in/your-image.png" /> <!-- Replace with real image URL -->
+    <!-- Primary SEO. The home page values below are what Google shows for the
+         site; other routes overwrite title/description/canonical at runtime
+         (src/Components/Seo.tsx). -->
+    <title>Voltra Energy – Lithium Battery & Hybrid Solar Inverter Manufacturer in India</title>
+    <meta name="description" content="Voltra Energy is a Make in India manufacturer of LiFePO4 lithium batteries, hybrid solar inverters (3–125 kW) and grid-scale BESS for homes, businesses and industry. 10-year warranty." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://www.voltra.in/" />
 
-  
-    <title>Voltra Energy</title>
+    <!-- Open Graph / social previews (WhatsApp, LinkedIn, Facebook) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Voltra Energy" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:title" content="Voltra Energy – Lithium Battery & Hybrid Solar Inverter Manufacturer in India" />
+    <meta property="og:description" content="LiFePO4 lithium batteries, hybrid solar inverters and grid-scale BESS — engineered and made in India. Power That Lasts." />
+    <meta property="og:url" content="https://www.voltra.in/" />
+    <meta property="og:image" content="https://www.voltra.in/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="699" />
+    <meta property="og:image:alt" content="Voltra battery energy storage container with solar panels and wind turbines" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Voltra Energy – Lithium Battery & Hybrid Solar Inverter Manufacturer in India" />
+    <meta name="twitter:description" content="LiFePO4 lithium batteries, hybrid solar inverters and grid-scale BESS — engineered and made in India." />
+    <meta name="twitter:image" content="https://www.voltra.in/og-image.jpg" />
+
+    <!-- Structured data: tells Google the brand name, logo, contact numbers and
+         address (feeds the knowledge panel and the site name in results). -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://www.voltra.in/#website",
+            "url": "https://www.voltra.in/",
+            "name": "Voltra Energy",
+            "alternateName": ["Voltra", "Voltra Technologies"],
+            "publisher": { "@id": "https://www.voltra.in/#organization" }
+          },
+          {
+            "@type": ["Organization", "LocalBusiness"],
+            "@id": "https://www.voltra.in/#organization",
+            "name": "Voltra Energy",
+            "legalName": "Voltra Technologies Pvt. Ltd.",
+            "url": "https://www.voltra.in/",
+            "logo": "https://www.voltra.in/voltra/logo-blue.png",
+            "image": "https://www.voltra.in/og-image.jpg",
+            "description": "Make in India manufacturer of LiFePO4 lithium batteries, hybrid solar inverters and grid-scale battery energy storage systems (BESS).",
+            "slogan": "Power That Lasts",
+            "email": "info@voltra.in",
+            "telephone": "+91-74969-62203",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "3rd Floor, Orchid Center, Golf Course Road, Sector-53",
+              "addressLocality": "Gurugram",
+              "addressRegion": "Haryana",
+              "addressCountry": "IN"
+            },
+            "areaServed": "IN",
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "contactType": "sales",
+                "telephone": "+91-74969-62203",
+                "areaServed": "IN",
+                "availableLanguage": ["English", "Hindi"]
+              },
+              {
+                "@type": "ContactPoint",
+                "contactType": "customer support",
+                "telephone": "+91-74969-64539",
+                "areaServed": "IN",
+                "availableLanguage": ["English", "Hindi"]
+              }
+            ],
+            "knowsAbout": [
+              "Lithium batteries",
+              "LiFePO4 batteries",
+              "Hybrid solar inverters",
+              "Battery energy storage systems",
+              "Solar energy storage"
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

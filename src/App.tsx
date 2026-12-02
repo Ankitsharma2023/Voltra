@@ -3,9 +3,9 @@ import Home from "./Components/Home";
 import "./App.css";
 import React from "react";
 import Navbar from "./Components/home/Navbar";
-import AnnouncementBar from "./Components/home/AnnouncementBar";
 import SiteFooter from "./Components/home/SiteFooter";
 import ScrollToTop from "./Components/ScrollToTop";
+import Seo from "./Components/Seo";
 import Products from "./Components/Product";
 import About from "./Components/About";
 import HybridInverters from "./Components/HybridInverters";
@@ -27,7 +27,7 @@ function App() {
     // sections; the font-sans default resolves to the Helvetica Neue stack.
     <div className="flex min-h-screen flex-col bg-page-wash font-sans text-navy">
       <ScrollToTop />
-      <AnnouncementBar />
+      <Seo />
       <Navbar />
       <main className="flex-1">
         <Routes>

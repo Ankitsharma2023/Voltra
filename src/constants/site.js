@@ -16,15 +16,6 @@
 /** Existing app routes — the only place URLs are hard-coded. */
 import { productsByKey } from "./catalog";
 
-// Top-of-site announcement strip. `prefix` only shows on wider screens so the
-// line stays short on phones.
-export const ANNOUNCEMENT = {
-  prefix: "Meet us at ",
-  event: "REI Expo",
-  venue: "Hall 7, Stall 7.72",
-  dates: "22–24 Oct 2026",
-};
-
 export const ROUTES = {
   home: "/",
   products: "/products",
@@ -145,6 +136,63 @@ const LVW_16S = {
   secondaryCta: { label: "Full Specification", to: ROUTES.contact },
 };
 
+const FUSION_1600_MAX = {
+  id: "volt-fusion-1600-max",
+  brand: "VOLT",
+  name: "FUSION 1600 Max",
+  badge: "SOLAR",
+  capacities: "1250 VA · 1000 Wh",
+  image: "/voltra/figma/bat-volt-fusion-1600-max.webp",
+  description: "Off-grid solar all-in-one with an in-built LiFePO4 battery and a built-in solar charger — solar plus grid backup for homes and shops.",
+  features: [
+    { title: "Built-in Solar Charger", detail: "1000 Wp off-grid solar, MPPT" },
+    { title: "Inbuilt LiFePO4", detail: "3,500+ cycle life" },
+    { title: "Solar + Grid Backup", detail: "<10 ms changeover" },
+  ],
+  specs: [
+    { label: "Capacity", value: "1250 VA / 1000 W" },
+    { label: "Battery", value: "12.8 V LiFePO4, in-built" },
+    { label: "Solar input", value: "1000 Wp off-grid" },
+    { label: "SPV Voc range", value: "36–60 V" },
+    { label: "Max. solar charge current", value: "50 A (MPPT, >95%)" },
+    { label: "Output waveform", value: "Pure sine wave, 220 V" },
+    { label: "Transfer time", value: "< 10 ms" },
+    { label: "Cycle life", value: "> 3,500 @ 80% DoD" },
+    { label: "Design life", value: "10+ years" },
+    { label: "Operating temperature", value: "0–45°C" },
+  ],
+  primaryCta: { label: "Order Now", to: ROUTES.contact },
+  secondaryCta: { label: "Full Specification", to: ROUTES.contact },
+};
+
+const FUSION_3000 = {
+  id: "volt-fusion-3000",
+  brand: "VOLT",
+  name: "FUSION 3000",
+  capacities: "2000 VA · 2560 Wh",
+  image: "/voltra/figma/bat-volt-fusion-3000.webp",
+  description: "Higher-capacity all-in-one power backup with an in-built LiFePO4 battery — no separate battery needed, for homes and offices.",
+  features: [
+    { title: "Inbuilt LiFePO4", detail: "25.6 V, 3,500+ cycle life" },
+    { title: "Fast Transfer", detail: "<10 ms mains to UPS" },
+    { title: "Compact", detail: "Single all-in-one unit" },
+  ],
+  specs: [
+    { label: "Capacity", value: "2000 VA / 1680 W" },
+    { label: "Battery", value: "25.6 V 100 Ah LiFePO4" },
+    { label: "Energy", value: "2560 Wh" },
+    { label: "Output waveform", value: "Pure sine wave, 220 V" },
+    { label: "UPS mode input", value: "170–265 V" },
+    { label: "Wide UPS mode input", value: "90–290 V" },
+    { label: "Mains charging current", value: "20 A" },
+    { label: "Cycle life", value: "> 3,500 @ 80% DoD" },
+    { label: "Design life", value: "10+ years" },
+    { label: "Operating temperature", value: "0–45°C" },
+  ],
+  primaryCta: { label: "Order Now", to: ROUTES.contact },
+  secondaryCta: { label: "Full Specification", to: ROUTES.contact },
+};
+
 export const RESIDENTIAL_BATTERIES = [
   batFig("wall", "volt-lvw-4s"),
   batFig("wall", "volt-lvw-4s-pro"),
@@ -157,10 +205,12 @@ export const RESIDENTIAL_BATTERIES = [
   batFig("floor-stack", "volt-lv314"),
   batFig("floor-stack", "volt-lvs"),
   batFig("all-in-one", "volt-fusion-1600"),
+  FUSION_1600_MAX,
+  FUSION_3000,
 ].filter(Boolean);
 
 // Hybrid Inverters page range — 15 products in the Figma order (single-phase
-// 3→8 kW, then NEXA, then three-phase 8→20 kW, then high-voltage 30→80 kW),
+// 3→8 kW, then NEXA, then three-phase 8→20 kW, then high-voltage 30→80 kW; legacy list),
 // each with its own Figma render.
 export const HYBRID_INVERTERS = [
   invFig("single-phase", "volt-3kw1"),
@@ -183,17 +233,62 @@ export const HYBRID_INVERTERS = [
 // ---- Hybrid Inverters page: Titan + Nexa series --------------------------
 // Cards reuse the catalog specs + Figma render but are rebranded "VOLT TITAN …"
 // / "VOLT NEXA …" with the IP rating (or HV) shown as the corner badge.
+// Every three-phase Titan (8–80 kW, LV and HV) shares the same enclosure, so
+// they all use the one Titan three-phase render.
+const PHASE_LABEL = {
+  "single-phase": "Single Phase",
+  "three-phase": "Three Phase",
+  "three-phase-hv": "Three Phase · High Voltage",
+};
+const TITAN_3P_IMG = "/voltra/figma/inv-titan-3p.webp";
 const titan = (key, id, name, badge) => {
   const p = invFig(key, id);
-  return p ? { ...p, brand: "VOLT TITAN", name, badge } : null;
+  if (!p) return null;
+  const image = key === "single-phase" ? p.image : TITAN_3P_IMG;
+  return { ...p, brand: "VOLT TITAN", name, badge, image, model: PHASE_LABEL[key] };
+};
+
+const TITAN_125K3P = {
+  id: "volt-125kw3",
+  brand: "VOLT TITAN",
+  name: "125K3P",
+  badge: "HV",
+  model: "Three Phase · High Voltage",
+  capacities: "125 kW",
+  image: "/voltra/figma/inv-titan-hv.webp",
+  description: "Flagship C&I three-phase high-voltage hybrid inverter with six MPPTs, 300 A battery charge/discharge and 100% unbalanced output, for large commercial and industrial sites.",
+  features: [
+    { title: "HV Battery Input", detail: "300–950 V, dual battery ports" },
+    { title: "High PV Oversizing", detail: "200% PV, 48 A per MPPT" },
+    { title: "Weatherproof", detail: "IP66 & C4 outdoor rated" },
+  ],
+  specs: [
+    { label: "Max. PV array power", value: "250 kWp" },
+    { label: "Max. PV input voltage", value: "1000 V" },
+    { label: "MPPT voltage range", value: "160–950 V" },
+    { label: "No. of MPPTs / strings", value: "6 / 3 per MPPT" },
+    { label: "Max. input current / MPPT", value: "48 A" },
+    { label: "Battery voltage range", value: "300–950 V" },
+    { label: "No. of battery inputs", value: "1 or 2" },
+    { label: "Max. charge / discharge current", value: "300 A (150 A × 2)" },
+    { label: "Rated output power", value: "125 kW" },
+    { label: "Max. apparent power", value: "125 kVA" },
+    { label: "Backup peak power", value: "165 kVA @ 10 s" },
+    { label: "On/off-grid switching", value: "< 20 ms" },
+    { label: "Max. efficiency", value: "98.0%" },
+    { label: "European efficiency", value: "97.8%" },
+    { label: "Ingress protection", value: "IP66 / C4" },
+  ],
+  primaryCta: { label: "Order Now", to: ROUTES.contact },
+  secondaryCta: { label: "Full Specification", to: ROUTES.contact },
 };
 
 export const TITAN_SERIES = {
   eyebrow: "Titan Series",
-  title: "VOLT TITAN Series — hybrid inverters from 3 kW to 80 kW.",
+  title: "VOLT TITAN Series — hybrid inverters from 3 kW to 125 kW.",
   groups: [
     {
-      label: "Single Phase · 3–8 kW",
+      label: "Single Phase · Low Voltage · 3–8 kW",
       products: [
         titan("single-phase", "volt-3kw1", "3K1P", "IP66"),
         titan("single-phase", "volt-5kw1", "5K1P", "IP66"),
@@ -202,7 +297,7 @@ export const TITAN_SERIES = {
       ].filter(Boolean),
     },
     {
-      label: "Three Phase · 8–20 kW",
+      label: "Three Phase · Low Voltage · 8–20 kW",
       products: [
         titan("three-phase", "volt-8kw3", "8K3P", "IP65"),
         titan("three-phase", "volt-10kw3", "10K3P", "IP65"),
@@ -212,46 +307,97 @@ export const TITAN_SERIES = {
       ].filter(Boolean),
     },
     {
-      label: "High Voltage · 30–80 kW",
+      label: "Three Phase · High Voltage · 30–125 kW",
       products: [
         titan("three-phase-hv", "volt-30kw3", "30K3P", "HV"),
         titan("three-phase-hv", "volt-40kw3", "40K3P", "HV"),
         titan("three-phase-hv", "volt-50kw3", "50K3P", "HV"),
         titan("three-phase-hv", "volt-60kw3", "60K3P", "HV"),
         titan("three-phase-hv", "volt-80kw3", "80K3P", "HV"),
+        TITAN_125K3P,
       ].filter(Boolean),
     },
   ],
 };
 
-const NEXA_IMG = "/voltra/figma/inv-nexa.webp";
-const nexaComingSoon = (id, name, kw) => ({
-  id,
+const NEXA_6K = {
+  id: "nexa-6k",
   brand: "VOLT NEXA",
-  name,
+  name: "6K",
   badge: "IP54",
-  capacities: `${kw} kW`,
-  image: NEXA_IMG,
-  description:
-    "New IP54 hybrid inverter in the Nexa series for larger homes and shops.",
+  model: "Single Phase",
+  capacities: "7.5 KVA · 6 kW",
+  image: "/voltra/figma/inv-nexa.webp",
+  description: "IP54 single-phase hybrid inverter in the NEXA series for larger homes and shops, with MPPT solar charging, Wi-Fi monitoring and CT anti-backflow support.",
   features: [
     { title: "Dust & Splash Proof", detail: "IP54 rated" },
-    { title: "Hybrid", detail: "Solar, battery and grid in one unit" },
+    { title: "MPPT Solar Charging", detail: "8,500 W PV, 60–500 V" },
+    { title: "Smart Monitoring", detail: "Wi-Fi + CT anti-backflow" },
   ],
-  specs: [],
-  comingSoon: true,
+  specs: [
+    { label: "Active power", value: "6 kW" },
+    { label: "Apparent power", value: "7.5 KVA" },
+    { label: "Rated power – battery inverter", value: "6,200 W" },
+    { label: "Rated power – PV inverter", value: "6,500 W" },
+    { label: "Peak power", value: "12,400 VA" },
+    { label: "Max. conversion efficiency", value: "98%" },
+    { label: "Battery voltage", value: "48 Vdc" },
+    { label: "PV max. input power", value: "8,500 W" },
+    { label: "MPPT input voltage range", value: "60–500 Vdc" },
+    { label: "Max. PV input current", value: "27 A" },
+    { label: "Max. charging current", value: "120 A" },
+    { label: "Switching time", value: "10 ms (computers) / 20 ms (appliances)" },
+    { label: "Protection", value: "IP54" },
+    { label: "Dimensions", value: "660 × 508 × 234 mm" },
+    { label: "Weight", value: "20.22 kg" },
+  ],
   primaryCta: { label: "Order Now", to: ROUTES.contact },
   secondaryCta: { label: "Full Specification", to: ROUTES.contact },
-});
+};
+
+const NEXA_10K = {
+  id: "nexa-10k",
+  brand: "VOLT NEXA",
+  name: "10K",
+  badge: "IP54",
+  model: "Single Phase",
+  capacities: "12.5 KVA · 10 kW",
+  image: "/voltra/figma/inv-nexa.webp",
+  description: "Dual-MPPT IP54 hybrid inverter in the NEXA series for large homes, shops and small offices, with parallel support up to 11 units.",
+  features: [
+    { title: "Dust & Splash Proof", detail: "IP54 rated" },
+    { title: "Dual MPPT", detail: "2 × 7,500 W PV, 90–500 V" },
+    { title: "Parallel Ready", detail: "Up to 11 units" },
+  ],
+  specs: [
+    { label: "Active power", value: "10 kW" },
+    { label: "Apparent power", value: "12.5 KVA" },
+    { label: "Rated power – battery inverter", value: "10,000 W" },
+    { label: "Rated power – PV inverter", value: "15,000 W" },
+    { label: "Peak power", value: "22,000 VA" },
+    { label: "Max. conversion efficiency", value: "98%" },
+    { label: "Battery voltage", value: "48 Vdc" },
+    { label: "PV max. input power", value: "2 × 7,500 W" },
+    { label: "MPPT input voltage range", value: "90–500 Vdc" },
+    { label: "Max. PV input current", value: "27 A / 27 A" },
+    { label: "Max. charging current", value: "150 A" },
+    { label: "Parallel", value: "Up to 11 units" },
+    { label: "Protection", value: "IP54" },
+    { label: "Dimensions", value: "790 × 525 × 262 mm" },
+    { label: "Weight", value: "30.31 kg" },
+  ],
+  primaryCta: { label: "Order Now", to: ROUTES.contact },
+  secondaryCta: { label: "Full Specification", to: ROUTES.contact },
+};
 
 const nexa4 = (() => {
   const p = invFig("single-phase", "nexa-4kw");
-  return p ? { ...p, brand: "VOLT NEXA", name: "4K1P", badge: "IP54", model: "Model no. VOLT0404K1P" } : null;
+  return p ? { ...p, brand: "VOLT NEXA", name: "4K1P", badge: "IP54", model: "Single Phase · Model no. VOLT0404K1P" } : null;
 })();
 
 export const NEXA_SERIES = {
   title: "VOLT NEXA Series — IP54 hybrid inverters for Indian homes.",
-  products: [nexa4, nexaComingSoon("nexa-6k", "6K", 6), nexaComingSoon("nexa-10k", "10K", 10)].filter(Boolean),
+  products: [nexa4, NEXA_6K, NEXA_10K].filter(Boolean),
 };
 
 // Flat list of every hybrid inverter (Titan + Nexa) in ascending kW order — for
@@ -261,10 +407,10 @@ export const ALL_INVERTERS = [
   nexa4,                                                 // 4 kW
   titan("single-phase", "volt-5kw1", "5K1P", "IP66"),   // 5 kW
   titan("single-phase", "volt-6kw1", "6K1P", "IP66"),   // 6 kW
-  nexaComingSoon("nexa-6k", "6K", 6),                    // 6 kW
+  NEXA_6K,                                               // 6 kW
   titan("single-phase", "volt-8kw1", "8K1P", "IP65"),   // 8 kW
   titan("three-phase", "volt-8kw3", "8K3P", "IP65"),    // 8 kW
-  nexaComingSoon("nexa-10k", "10K", 10),                 // 10 kW
+  NEXA_10K,                                              // 10 kW
   titan("three-phase", "volt-10kw3", "10K3P", "IP65"),  // 10 kW
   titan("three-phase", "volt-12kw3", "12K3P", "IP65"),  // 12 kW
   titan("three-phase", "volt-15kw3", "15K3P", "IP65"),  // 15 kW
@@ -274,6 +420,7 @@ export const ALL_INVERTERS = [
   titan("three-phase-hv", "volt-50kw3", "50K3P", "HV"), // 50 kW
   titan("three-phase-hv", "volt-60kw3", "60K3P", "HV"), // 60 kW
   titan("three-phase-hv", "volt-80kw3", "80K3P", "HV"), // 80 kW
+  TITAN_125K3P,                                          // 125 kW
 ].filter(Boolean);
 
 // VOLT-MAX — 20-ft liquid-cooled utility-scale ESS container (MAX Leaflet).
@@ -324,15 +471,104 @@ const VOLT_MAX = {
   secondaryCta: { label: "Full Specification", to: ROUTES.contact },
 };
 
+const HVS_16S = {
+  id: "volt-hvs-16s",
+  brand: "VOLT",
+  name: "HVS 16S",
+  badge: "OPEN RACK",
+  capacities: "5.12 KWH / module",
+  image: "/voltra/figma/hv-hvs-16s.webp",
+  description: "51.2 V · 100 Ah LFP battery module for open-rack high-voltage strings — up to 16 modules in series, paired with VOLT TITAN HV inverters.",
+  features: [
+    { title: "Scalable", detail: "Up to 16 modules in series" },
+    { title: "High Voltage", detail: "System voltage up to 1000 V DC" },
+    { title: "Long Life", detail: "6,000+ cycles, 10-year warranty with Voltra BMU" },
+  ],
+  specs: [
+    { label: "Module", value: "51.2 V · 100 Ah LFP" },
+    { label: "Module energy", value: "5.12 KWH" },
+    { label: "String", value: "Up to 16 in series" },
+    { label: "System voltage", value: "Up to 1000 V DC" },
+    { label: "Cycle life", value: "6,000+" },
+    { label: "Installation", value: "Rack-mounted, open rack" },
+    { label: "Warranty", value: "10 years with Voltra BMU" },
+  ],
+  primaryCta: { label: "Order Now", to: ROUTES.contact },
+  secondaryCta: { label: "Full Specification", to: ROUTES.contact },
+};
+
+const HVS_16S_PRO = {
+  id: "volt-hvs-16s-pro",
+  brand: "VOLT",
+  name: "HVS 16S Pro",
+  badge: "TOWER",
+  capacities: "30.72 – 51.2 KWH",
+  image: "/voltra/figma/hv-hvs-16s-pro.webp",
+  description: "Ready-to-install high-voltage battery tower with BMU and smart BMS — a complete HV system for villas, farms and small C&I sites.",
+  features: [
+    { title: "Complete System", detail: "Tower with BMU & smart BMS" },
+    { title: "Flexible", detail: "6 / 7 / 8 / 10 modules" },
+    { title: "Long Life", detail: "6,000+ cycles, 10-year warranty" },
+  ],
+  specs: [
+    { label: "Modules", value: "6 / 7 / 8 / 10" },
+    { label: "System energy", value: "30.72 – 51.2 KWH" },
+    { label: "Nominal voltage", value: "256 – 512 V" },
+    { label: "Max. output power", value: "30.72 – 51.2 kW" },
+    { label: "Cell type", value: "100 Ah LFP" },
+    { label: "Cycle life", value: "6,000+" },
+    { label: "Warranty", value: "10 years" },
+  ],
+  primaryCta: { label: "Order Now", to: ROUTES.contact },
+  secondaryCta: { label: "Full Specification", to: ROUTES.contact },
+};
+
+const LINK_261 = {
+  id: "volt-link-261",
+  brand: "VOLT",
+  name: "LINK 261",
+  badge: "IP55",
+  capacities: "261 KWH",
+  image: "/voltra/figma/hv-link-261.webp",
+  description: "All-in-one liquid-cooled ESS cabinet with pack-level liquid cooling that holds cell temperature difference within 3°C — 125 kW / 261 KWH on a 1.4 m² footprint.",
+  features: [
+    { title: "Compact", detail: "1.4 m² footprint, fast installation" },
+    { title: "Long Cycle Life", detail: "Over 8,000 cycles" },
+    { title: "Ultimate Safety", detail: "In-PACK fire warning with aerosol protection" },
+  ],
+  specs: [
+    { label: "Cell type", value: "LFP 314 Ah" },
+    { label: "System configuration", value: "261 KWH / 1P260S" },
+    { label: "Rated DC voltage", value: "832 V" },
+    { label: "DC voltage range", value: "728 ~ 936 V" },
+    { label: "Rated output power", value: "125 kW" },
+    { label: "Rated AC voltage", value: "400 V, 3W+N+PE" },
+    { label: "Max. round-trip efficiency", value: "89%" },
+    { label: "Cycle life", value: "≥ 8,000" },
+    { label: "Cooling", value: "Liquid + forced air" },
+    { label: "Ingress rating", value: "IP55, C4 anticorrosion" },
+    { label: "Dimensions (W×D×H)", value: "1,050 × 1,350 × 2,400 mm" },
+    { label: "Weight", value: "2,600 kg" },
+  ],
+  primaryCta: { label: "Order Now", to: ROUTES.contact },
+  secondaryCta: { label: "Full Specification", to: ROUTES.contact },
+};
+
+const HVC = withImg(productsByKey("hv-rack")[0], "/voltra/figma/home-hv-2.webp"); // VOLT-HVC rack
+const LINK = withImg(productsByKey("containerized")[0], "/voltra/figma/home-hv-1.webp"); // VOLT-LINK cabinet
+const LINK_AIR = withImg(productsByKey("containerized")[1], "/voltra/figma/home-hv-3.webp"); // VOLT-LINK AIR
+
+// Full ESS range — BESS page and the /products catalogue.
 export const HIGH_VOLTAGE_PRODUCTS = {
   title: "Energy Storage Systems · 25 KWH to 20 MWh",
   subtitle: "Modular storage for C&I and utility projects.",
-  products: [
-    withImg(productsByKey("hv-rack")[0], "/voltra/figma/home-hv-2.webp"), // VOLT-HVC rack
-    withImg(productsByKey("containerized")[0], "/voltra/figma/home-hv-1.webp"), // VOLT-LINK cabinet
-    withImg(productsByKey("containerized")[1], "/voltra/figma/home-hv-3.webp"), // VOLT-LINK AIR
-    VOLT_MAX,
-  ].filter(Boolean),
+  products: [HVC, HVS_16S, HVS_16S_PRO, LINK, LINK_AIR, LINK_261, VOLT_MAX].filter(Boolean),
+};
+
+// Home page shows a shorter highlight row of the same range.
+export const HOME_HIGH_VOLTAGE_PRODUCTS = {
+  ...HIGH_VOLTAGE_PRODUCTS,
+  products: [HVC, LINK, LINK_AIR, VOLT_MAX].filter(Boolean),
 };
 
 export const BATTERY_SOLUTIONS = {
@@ -348,9 +584,9 @@ export const INVERTER_SOLUTIONS = {
   title: "Hybrid Inverters · 3 kW to 125 kW",
   subtitle: "Single-phase to three-phase, homes to factories.",
   products: [
-    withImg(byId("single-phase", "volt-3kw1"), "/voltra/figma/home-inv-1.webp"),
-    withImg(productsByKey("three-phase")[0], "/voltra/figma/home-inv-2.webp"),
-    withImg(productsByKey("three-phase-hv")[0], "/voltra/figma/home-inv-3.webp"),
+    titan("single-phase", "volt-5kw1", "5K1P", "IP66"),
+    NEXA_10K,
+    TITAN_125K3P,
   ].filter(Boolean),
 };
 
@@ -935,7 +1171,7 @@ export const ENERGY_ADVISOR = {
         id: "inverters",
         label: "Inverters",
         title: "Hybrid Inverters",
-        series: "TITAN & NEXA · 3 – 80 kW",
+        series: "TITAN & NEXA · 3 – 125 kW",
         body: [
           "A hybrid inverter is the brain of your solar-plus-storage system. It uses Maximum Power Point Tracking (MPPT) to extract peak energy from your solar panels — continuously adjusting voltage and current to match panel conditions hundreds of times per second.",
           "Unlike a basic string inverter, it intelligently routes power between solar, battery and grid in milliseconds — charging the battery when solar is abundant, switching to battery during cuts, and exporting surplus when allowed.",

@@ -7,7 +7,7 @@ import WhyVoltra from "./home/WhyVoltra";
 import MissionStats from "./home/MissionStats";
 import FaqCta from "./home/FaqCta";
 import Gigafactory from "./home/Gigafactory";
-import { BATTERY_SOLUTIONS, INVERTER_SOLUTIONS, HIGH_VOLTAGE_PRODUCTS, ROUTES } from "../constants/site";
+import { BATTERY_SOLUTIONS, INVERTER_SOLUTIONS, HOME_HIGH_VOLTAGE_PRODUCTS, ROUTES } from "../constants/site";
 
 /**
  * Home — the redesigned Voltra landing page. Purely a composition of section
@@ -34,9 +34,9 @@ const Home = () => {
         cta={{ label: "View More Inverters", to: ROUTES.hybridInverters }}
       />
       <ProductSolutions
-        title={HIGH_VOLTAGE_PRODUCTS.title}
-        subtitle={HIGH_VOLTAGE_PRODUCTS.subtitle}
-        products={HIGH_VOLTAGE_PRODUCTS.products}
+        title={HOME_HIGH_VOLTAGE_PRODUCTS.title}
+        subtitle={HOME_HIGH_VOLTAGE_PRODUCTS.subtitle}
+        products={HOME_HIGH_VOLTAGE_PRODUCTS.products}
         cta={{ label: "View More BESS", to: ROUTES.gridBess }}
       />
       <WhyVoltra />
