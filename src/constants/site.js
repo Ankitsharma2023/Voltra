@@ -392,7 +392,7 @@ const NEXA_10K = {
 
 const nexa4 = (() => {
   const p = invFig("single-phase", "nexa-4kw");
-  return p ? { ...p, brand: "VOLT NEXA", name: "4K1P", badge: "IP54", model: "Single Phase · Model no. VOLT0404K1P" } : null;
+  return p ? { ...p, brand: "VOLT NEXA", name: "4K1P", badge: "IP54", model: "Single Phase" } : null;
 })();
 
 export const NEXA_SERIES = {
