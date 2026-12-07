@@ -2,6 +2,7 @@ import React from "react";
 import ProductPageHero from "./productPage/ProductPageHero";
 import SeriesSection from "./productPage/SeriesSection";
 import DarkFeatures from "./productPage/DarkFeatures";
+import FaqSection from "./productPage/FaqSection";
 import { HYBRID_PAGE, TITAN_SERIES, NEXA_SERIES } from "../constants/site";
 import { assets } from "../constants/assets";
 
@@ -35,6 +36,7 @@ export default function HybridInverters() {
         subtitle={HYBRID_PAGE.features.subtitle}
         items={HYBRID_PAGE.features.items}
       />
+      <FaqSection faqs={HYBRID_PAGE.faqs} />
     </div>
   );
 }

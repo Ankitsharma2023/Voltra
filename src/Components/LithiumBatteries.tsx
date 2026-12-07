@@ -2,6 +2,7 @@ import React from "react";
 import ProductPageHero from "./productPage/ProductPageHero";
 import ProductSolutions from "./home/ProductSolutions";
 import DarkFeatures from "./productPage/DarkFeatures";
+import FaqSection from "./productPage/FaqSection";
 import { LITHIUM_PAGE } from "../constants/site";
 import { assets } from "../constants/assets";
 
@@ -28,6 +29,7 @@ export default function LithiumBatteries() {
         subtitle={LITHIUM_PAGE.features.subtitle}
         items={LITHIUM_PAGE.features.items}
       />
+      <FaqSection faqs={LITHIUM_PAGE.faqs} />
     </div>
   );
 }

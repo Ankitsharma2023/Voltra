@@ -773,7 +773,7 @@ export const ABOUT_PAGE = {
 export const HYBRID_PAGE = {
   hero: {
     eyebrow: "Hybrid Inverters",
-    title: "One box. Solar, battery and grid — perfectly orchestrated.",
+    title: "Hybrid solar inverters — solar, battery and grid in one box.",
     subtitle:
       "Voltra hybrid inverters intelligently route power between your solar panels, Li-ion battery and the grid — 24×7.",
   },
@@ -812,6 +812,35 @@ export const HYBRID_PAGE = {
       { icon: "chat", title: "Grid-Code Compliant", body: "CEA / IEC 61727 / 62116 certified for safe grid interconnection in India." },
     ],
   },
+  // Visible Q&A aimed at what people type into Google ("best hybrid inverter
+  // for home", "which inverter size do I need"...). Facts here must match the
+  // product data above — keep them in sync when specs change.
+  faqs: [
+    {
+      q: "What is a hybrid solar inverter?",
+      a: "A hybrid solar inverter runs your solar panels, battery and grid connection from one unit. It uses solar power first, stores the extra in your battery, and draws from the grid only when needed. If the grid fails, a Voltra hybrid inverter switches to battery backup in under 10 ms, so lights, computers and appliances keep running.",
+    },
+    {
+      q: "What size hybrid inverter do I need for my home?",
+      a: "It depends on your running load and your electricity connection. Homes on a single-phase supply usually choose between 3 kW and 8 kW (VOLT TITAN 3K1P–8K1P or VOLT NEXA 4K1P, 6K and 10K). Larger homes, offices and shops on a three-phase supply use 8 kW to 20 kW three-phase models, and commercial or industrial sites use the 30 kW to 125 kW high-voltage range. Our free Energy Advisor recommends a size from your appliances.",
+    },
+    {
+      q: "Should I choose a single-phase or three-phase hybrid inverter?",
+      a: "Match the inverter to your electricity connection. If your meter is single-phase, pick a single-phase model; if you have a three-phase connection (common with multiple ACs, lifts or motors), pick a three-phase model so the load stays balanced across all phases.",
+    },
+    {
+      q: "Which batteries work with Voltra hybrid inverters?",
+      a: "Voltra hybrid inverters are designed for lithium-ion batteries, including Voltra LiFePO4 batteries, and the single-phase TITAN models also support lead-acid batteries. Pairing with a Voltra lithium battery gives you app monitoring of the whole system in one place.",
+    },
+    {
+      q: "Can a Voltra hybrid inverter be installed outdoors?",
+      a: "Yes — the VOLT TITAN series is rated IP65 to IP66, sealed against dust and heavy rain, so it can be mounted outdoors. The VOLT NEXA series is IP54 and suits indoor or sheltered locations.",
+    },
+    {
+      q: "Are Voltra hybrid inverters made in India?",
+      a: "Yes. Voltra hybrid inverters are engineered and built in India for Indian grid conditions — voltage swings, heat and dust — and are designed to CEA / IEC 61727 / IEC 62116 grid-connection requirements.",
+    },
+  ],
 };
 
 /**
@@ -822,7 +851,7 @@ export const HYBRID_PAGE = {
 export const LITHIUM_PAGE = {
   hero: {
     eyebrow: "Li-ion Batteries",
-    title: "Safe, long-life LFP storage for every Indian home and business.",
+    title: "LiFePO4 lithium batteries — safe, long-life storage for every Indian home and business.",
     subtitle:
       "From 1.28 KWH wall-mount units to 256 KWH stackable towers — Voltra Li-ion batteries store solar by day and power your loads by night.",
   },
@@ -860,6 +889,32 @@ export const LITHIUM_PAGE = {
       { icon: "badge-check", title: "Certified Safe", body: "IEC 62619 / UL 1973 tested with IP65 outdoor-rated enclosures." },
     ],
   },
+  faqs: [
+    {
+      q: "What is a LiFePO4 lithium battery?",
+      a: "LiFePO4 (lithium iron phosphate, or LFP) is the safest lithium-ion chemistry. It is non-flammable and thermally stable even in Indian summers, and Voltra LiFePO4 batteries are rated for 3,500 to 8,000+ charge cycles depending on the model — far longer than lead-acid batteries.",
+    },
+    {
+      q: "Is a lithium battery better than a lead-acid inverter battery?",
+      a: "For most homes and businesses, yes. A LiFePO4 battery lasts many times more cycles, gives you nearly double the usable capacity, charges faster and needs no water top-ups or maintenance. It costs more upfront but usually works out cheaper over its life.",
+    },
+    {
+      q: "Which lithium battery capacity do I need for my home or solar system?",
+      a: "Work out the load you want to back up and for how many hours. Voltra batteries start at 1.28 KWH and scale to 256 KWH by connecting up to 16 batteries in parallel, so you can start small and add capacity later. Our Energy Advisor and inverter & battery sizing guide walk you through it.",
+    },
+    {
+      q: "How long does a Voltra lithium battery last?",
+      a: "It depends on the model: Voltra LiFePO4 batteries are rated from 3,500 cycles (compact home units) to 8,000+ cycles (VOLT-LV314 and larger systems), with up to a 15-year design life — many years of daily solar charging and discharging.",
+    },
+    {
+      q: "Are Voltra lithium batteries safe for Indian homes?",
+      a: "Yes. LFP chemistry does not go into thermal runaway, every pack has a multi-layer BMS that protects each cell, and the batteries are tested to IEC 62619 / UL 1973 with IP65-rated enclosures.",
+    },
+    {
+      q: "Can I use a Voltra lithium battery with a solar inverter?",
+      a: "Yes. Voltra batteries are built for solar storage and pair directly with Voltra hybrid inverters, storing solar power by day and running your loads at night or during power cuts.",
+    },
+  ],
 };
 
 /**
@@ -870,7 +925,7 @@ export const LITHIUM_PAGE = {
 export const BESS_PAGE = {
   hero: {
     eyebrow: "Grid-Scale BESS",
-    title: "Storage that the Indian grid can rely on.",
+    title: "Battery energy storage systems (BESS) the Indian grid can rely on.",
     subtitle:
       "Voltra BESS platforms deliver dispatchable energy for IPPs, DISCOMs, industrial parks and renewable developers — built on the safest LFP chemistry and engineered in India.",
   },
@@ -903,6 +958,28 @@ export const BESS_PAGE = {
       { icon: "shield-check", title: "Grid-Code Compliant", body: "CEA / IEC 62933 certified for safe interconnection at substation scale." },
     ],
   },
+  faqs: [
+    {
+      q: "What is a battery energy storage system (BESS)?",
+      a: "A BESS stores electricity in large battery banks and releases it when needed. A complete system combines LFP batteries with a power conversion system (PCS), battery management (BMS), energy management (EMS), cooling and fire safety — which Voltra integrates into one cabinet or container.",
+    },
+    {
+      q: "What sizes of BESS does Voltra make?",
+      a: "Voltra BESS starts with 25 KWH cabinets and scales to MWh-scale containers by adding units, covering commercial & industrial sites, utilities and renewable developers on one modular platform.",
+    },
+    {
+      q: "Can a BESS replace a diesel generator?",
+      a: "In many cases, yes. A BESS takes over instantly with no fuel, noise or emissions, can be charged from solar, and has far lower running costs. Read our BESS vs diesel generator guide for a full comparison.",
+    },
+    {
+      q: "What is a BESS used for?",
+      a: "Common uses are peak shaving to cut demand charges, firming solar and wind output, frequency regulation, backup power and black start for grids and micro-grids.",
+    },
+    {
+      q: "Air-cooled or liquid-cooled BESS — which is better?",
+      a: "Both work well; Voltra offers air- and liquid-cooled systems on LFP 314 Ah cells. Liquid cooling keeps cell temperatures more even (under 3°C difference) for longer life in large containers, while air cooling suits smaller cabinet installations.",
+    },
+  ],
 };
 
 /**
