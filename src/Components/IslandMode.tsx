@@ -19,7 +19,7 @@ export default function IslandModeSection() {
     {/* Hero Section */}
     <section className="flex w-full flex-col md:flex-row items-center justify-between bg-white gap-4 text-[Akshar]">
       <div className="w-full md:w-1/2 space-y-4 md:space-y-6 p-6 md:p-12 lg:p-24">
-        <h2 className="text-4xl sm:text-5xl lg:text-[64px] font-medium text-[#0C33F2]">Island Mode</h2>
+        <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-medium text-[#0C33F2]">Island Mode</h1>
         <p className="font-gilroy text-sm md:text-[16px]">
           Island BESS are commonly found in remote areas such as rural towns
           and mine sites, where access to the utility grid is limited. Island

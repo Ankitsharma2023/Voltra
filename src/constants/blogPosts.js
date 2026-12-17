@@ -18,6 +18,9 @@
 export const BLOG_POSTS = [
   {
     slug: "inverter-ip-rating-ip21-ip65-ip66",
+    seoTitle: "IP21 vs IP65 vs IP66: Which Inverter Rating? | Voltra",
+    seoDescription:
+      "What IP21, IP54, IP65 and IP66 mean for solar inverters in India, and which rating you need for indoor, covered or fully outdoor installation.",
     imageKey: "featured",
     category: "Inverters",
     date: "18 Jun 2026",
@@ -84,19 +87,22 @@ export const BLOG_POSTS = [
 
   {
     slug: "inverter-battery-sizing-guide",
+    seoTitle: "Inverter & Battery Size Guide: kW and kWh | Voltra",
+    seoDescription:
+      "How to size a hybrid inverter (kW) and lithium battery (kWh) for your home or business: list your loads, backup hours and solar, with examples.",
     imageKey: "thumb1",
     category: "How-to",
     date: "02 Jun 2026",
     readTime: "7 min read",
-    title: "Inverter and Battery Sizing Guide — How to Choose the Right kW and KWH for Your Home",
+    title: "Inverter and Battery Sizing Guide — How to Choose the Right kW and kWh for Your Home",
     excerpt:
       "The most common mistake in backup power planning isn't the brand — it's the size. Here's the actual math to size a hybrid inverter and battery with confidence.",
     tags: ["Sizing", "Residential", "How-to"],
     blocks: [
-      { t: "lead", text: `To size a hybrid inverter and battery correctly, calculate your total connected load in watts (inverter sizing) and your daily energy consumption in KWH multiplied by desired backup hours (battery sizing). Add a 20–25% safety margin on both. Undersizing causes overload trips; oversizing wastes money on unused capacity.` },
+      { t: "lead", text: `To size a hybrid inverter and battery correctly, calculate your total connected load in watts (inverter sizing) and your daily energy consumption in kWh multiplied by desired backup hours (battery sizing). Add a 20–25% safety margin on both. Undersizing causes overload trips; oversizing wastes money on unused capacity.` },
       { t: "p", text: `One of the most common mistakes in solar and backup power planning isn't choosing the wrong brand — it's choosing the wrong size. An inverter that's too small trips under load. A battery that's too small runs out of backup exactly when you need it most. This guide walks through the actual math, step by step, so you can size your system with confidence — whether for a home, shop, clinic, or small industrial unit.` },
       { t: "h2", text: `Step 1: Understand the Two Different Numbers` },
-      { t: "p", text: `Inverter capacity (kW) tells you the maximum instantaneous power your system can deliver at any moment — it's about how many appliances you can run at the same time. Battery capacity (KWH) tells you the total energy reserve — it's about how long those appliances can keep running once you're off solar/grid and on backup.` },
+      { t: "p", text: `Inverter capacity (kW) tells you the maximum instantaneous power your system can deliver at any moment — it's about how many appliances you can run at the same time. Battery capacity (kWh) tells you the total energy reserve — it's about how long those appliances can keep running once you're off solar/grid and on backup.` },
       { t: "p", text: `Confusing these two is the #1 sizing mistake. A 5kW inverter with a small battery can power heavy loads briefly but won't sustain them for hours. A large battery paired with an undersized inverter can store plenty of energy but can't discharge it fast enough for high-power appliances like ACs or motors.` },
       { t: "h2", text: `Step 2: Calculate Your Connected Load (for Inverter Sizing)` },
       { t: "p", text: `List every appliance you might run simultaneously during a power cut, along with its running wattage:` },
@@ -114,12 +120,12 @@ export const BLOG_POSTS = [
       { t: "p", text: `Add these up for your worst-case simultaneous scenario, then add a 20–25% buffer for motor starting surges (fans, pumps, and ACs draw 2–3x their running wattage for a fraction of a second at startup). This buffered total is your minimum required inverter kW.` },
       { t: "p", text: `Example: A home running lights, fans, fridge, TV, and one AC simultaneously totals roughly 2.5–3kW running load. With a 25% surge buffer, a 4–5kW inverter — like the Voltra 5kW Hybrid Inverter — comfortably covers this with headroom for future load additions.` },
       { t: "h2", text: `Step 3: Calculate Your Daily Energy Need (for Battery Sizing)` },
-      { t: "p", text: `Battery sizing works differently — it's about total energy over time, not peak power. The formula is: Battery KWH needed = Total load (kW) × Backup hours required.` },
+      { t: "p", text: `Battery sizing works differently — it's about total energy over time, not peak power. The formula is: Battery kWh needed = Total load (kW) × Backup hours required.` },
       { t: "p", text: `Example: If your essential backup loads (lights, fans, fridge, Wi-Fi, TV — skipping the AC during outages) total roughly 0.8kW, and you want 6 hours of backup during a power cut: 0.8kW × 6 hours = 4.8KWH. This is almost exactly the usable capacity of the Voltra LVW-16S Ultra (5.12KWH) — a well-matched pairing for a typical urban home wanting a half-night's essential backup.` },
       { t: "h2", text: `Step 4: Apply the Right Safety Margins` },
       { t: "ul", items: [
         `Inverter: Add 20–25% over your calculated peak load to handle motor starting surges and future appliance additions.`,
-        `Battery: Add 15–20% over your calculated KWH need, since usable capacity is typically slightly below rated capacity, and battery performance can vary slightly with temperature and age.`,
+        `Battery: Add 15–20% over your calculated kWh need, since usable capacity is typically slightly below rated capacity, and battery performance can vary slightly with temperature and age.`,
         `Never size battery based on inverter's maximum rating — size it based on actual expected backup load and duration, or you'll pay for capacity you rarely use.`,
       ] },
       { t: "h2", text: `Step 5: Match Inverter and Battery Voltage/Communication Compatibility` },
@@ -141,15 +147,18 @@ export const BLOG_POSTS = [
     ],
     faqs: [
       { q: `What size inverter do I need for a 3BHK home in India?`, a: `Most 3BHK homes with lights, fans, a refrigerator, TV, and one AC running simultaneously need a 4–5kW inverter to safely handle running load plus motor-starting surges.` },
-      { q: `How many KWH battery do I need for 8 hours of backup?`, a: `Multiply your essential load in kW by 8. For example, a 0.6kW essential load (lights, fans, fridge, router) needs approximately 4.8–5KWH of usable battery capacity for 8 hours of backup.` },
+      { q: `How many kWh battery do I need for 8 hours of backup?`, a: `Multiply your essential load in kW by 8. For example, a 0.6kW essential load (lights, fans, fridge, router) needs approximately 4.8–5KWH of usable battery capacity for 8 hours of backup.` },
       { q: `Is bigger always better when sizing an inverter and battery?`, a: `No. Oversizing means paying for capacity you don't use and running the inverter below its efficient operating range. It's better to size accurately with a 20–25% safety margin and expand later using a parallel-ready, modular system.` },
       { q: `Can I add more battery capacity later without replacing my inverter?`, a: `Yes, if your inverter and battery are designed for modular expansion. The Voltra 5kW Hybrid Inverter and LVW-16S Ultra battery both support parallel/modular scaling, so capacity can be added as your needs grow.` },
-      { q: `What's the difference between kW and KWH in simple terms?`, a: `kW measures power — how much you can use at one instant. KWH measures energy — how much you can use over time. Inverter size is chosen based on kW (peak load); battery size is chosen based on KWH (total backup energy needed).` },
+      { q: `What's the difference between kW and kWh in simple terms?`, a: `kW measures power — how much you can use at one instant. kWh measures energy — how much you can use over time. Inverter size is chosen based on kW (peak load); battery size is chosen based on kWh (total backup energy needed).` },
     ],
   },
 
   {
     slug: "bess-vs-diesel-generator",
+    seoTitle: "BESS vs Diesel Generator: Cost & Benefits | Voltra",
+    seoDescription:
+      "Why Indian businesses are replacing diesel generators with battery energy storage (BESS): instant backup, no fuel or noise, lower running cost.",
     imageKey: "thumb2",
     category: "BESS",
     date: "20 May 2026",
@@ -202,6 +211,9 @@ export const BLOG_POSTS = [
 
   {
     slug: "bess-himachal-grid-case-study",
+    seoTitle: "BESS in Himachal: Grid Resilience Case Study | Voltra",
+    seoDescription:
+      "How battery energy storage keeps power stable on weak hill-state grids in Himachal Pradesh: outages, voltage swings and solar firming.",
     imageKey: "thumb3",
     category: "Case Study",
     date: "06 May 2026",
@@ -256,6 +268,9 @@ export const BLOG_POSTS = [
 
   {
     slug: "lithium-vs-lead-acid-batteries",
+    seoTitle: "Lithium vs Lead-Acid Inverter Battery | Voltra",
+    seoDescription:
+      "LiFePO4 vs lead-acid for your inverter: cycle life, usable capacity, charging speed, maintenance and real cost over 10 years in India.",
     imageKey: "thumb1",
     category: "Batteries",
     date: "24 Jul 2026",
@@ -318,6 +333,9 @@ export const BLOG_POSTS = [
 
   {
     slug: "on-grid-vs-off-grid-vs-hybrid-inverter",
+    seoTitle: "On-Grid vs Off-Grid vs Hybrid Inverter | Voltra",
+    seoDescription:
+      "On-grid, off-grid or hybrid solar inverter? How each works, backup during power cuts, battery needs and which suits Indian homes and shops.",
     imageKey: "thumb2",
     category: "Inverters",
     date: "18 Jul 2026",

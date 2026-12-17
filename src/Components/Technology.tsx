@@ -134,9 +134,9 @@ const Technology = () => {
 
   {/* Testing & Analysis Section */}
   <section className="w-full flex flex-col justify-start items-center bg-white font-[Akshar] gap-8 px-4 mt-12">
-    <h1 className="text-3xl md:text-[40px] font-medium text-[#0C33F2] mt-10 md:mt-20 text-center">
+    <h2 className="text-3xl md:text-[40px] font-medium text-[#0C33F2] mt-10 md:mt-20 text-center">
       Testing & Analysis
-    </h1>
+    </h2>
 
     <div className="flex flex-col w-full justify-center items-center gap-4">
       {/* First row of cards - responsive grid */}
@@ -280,7 +280,7 @@ const Technology = () => {
            </h3>
          </div>
          <p className="text-base mb-3 font-gilroy">
-           Voltra's Modular Cabinet configurations enable seamless scaling from KWH to MWh systems.
+           Voltra's Modular Cabinet configurations enable seamless scaling from kWh to MWh systems.
          </p>
          <p className="text-base font-gilroy">
            These solutions offer superior efficiency and reliability, easy maintenance, and longer battery life.

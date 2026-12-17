@@ -19,7 +19,7 @@ export default function HybridModeSection() {
     {/* Hero Section */}
     <section className="flex w-full flex-col md:flex-row items-center justify-between bg-white gap-4 text-[Akshar]">
       <div className="w-full md:w-1/2 space-y-4 md:space-y-6 p-6 md:p-12 lg:p-24">
-        <h2 className="text-4xl sm:text-5xl lg:text-[64px] font-medium text-[#0C33F2]">Hybrid Mode</h2>
+        <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-medium text-[#0C33F2]">Hybrid Mode</h1>
         <p className="font-gilroy text-sm sm:text-base">
           Hybrid Mode integrates multiple energy sources like Grid, Solar PV,
           Generators, etc., and helps in enhancing the overall efficiency and

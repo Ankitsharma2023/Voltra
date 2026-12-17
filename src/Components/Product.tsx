@@ -62,7 +62,7 @@ export default function Products() {
       <ProductSolutions
         id="inverters"
         eyebrow="Inverters"
-        title="Hybrid Inverters · 3 kW to 80 kW"
+        title="Hybrid Inverters · 3 kW to 125 kW"
         products={ALL_INVERTERS}
         tall
       />
@@ -71,7 +71,7 @@ export default function Products() {
       <ProductSolutions
         id="batteries"
         eyebrow="Batteries"
-        title="LiFePO4 Lithium Batteries · 1.28 KWH to 256 KWH"
+        title="LiFePO4 Lithium Batteries · 1.28 kWh to 256 kWh"
         products={RESIDENTIAL_BATTERIES}
       />
 

@@ -70,7 +70,7 @@ export default function SiteFooter() {
             edge cuts him at ~waist (only the top half shows). */}
         <img
           src={assets.footer.founder}
-          alt=""
+          alt="Founder of Voltra Energy"
           className="pointer-events-none absolute right-6 top-10 hidden h-[900px] w-auto max-w-none select-none object-contain object-top lg:block xl:right-16"
         />
 

@@ -5,9 +5,8 @@ import { PAGES as PAGES_DATA, SITE_URL, BRAND } from "../constants/seo";
 
 /**
  * Seo — sets the <title>, meta description, canonical URL and social tags for
- * the current route. index.html carries the home-page values as the default
- * (what crawlers see before JS runs); this keeps every other page distinct so
- * Google can show proper titles for the sitelinks under the main result.
+ * the current route as the visitor navigates. The same values are baked into
+ * each route's prerendered HTML at build time (scripts/seo-pages.mjs).
  */
 type PageSeo = { title: string; description: string };
 const SITE = SITE_URL;
@@ -38,7 +37,7 @@ function resolve(pathname: string): PageSeo {
   if (PAGES[path]) return PAGES[path];
   const blog = path.match(/^\/blog\/([^/]+)$/);
   const post = blog ? BLOG_POST_BY_SLUG[blog[1]] : undefined;
-  if (post) return { title: `${post.title} | ${BRAND}`, description: post.excerpt };
+  if (post) return { title: post.seoTitle ?? `${post.title} | ${BRAND}`, description: post.seoDescription ?? post.excerpt };
   return PAGES["/"];
 }
 

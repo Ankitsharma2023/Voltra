@@ -37,7 +37,7 @@ function FeatureCard({
         // the radial mask feathers the remaining edges so nothing reads as a box.
         <img
           src={image}
-          alt=""
+          alt={title}
           style={{ WebkitMaskImage: IMAGE_MASK, maskImage: IMAGE_MASK }}
           className="pointer-events-none absolute bottom-0 right-0 h-[66%] w-[40%] object-contain object-right-bottom mix-blend-multiply sm:h-[74%] sm:w-[44%]"
         />

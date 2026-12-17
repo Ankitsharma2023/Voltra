@@ -11,7 +11,7 @@
  *
  *  Titles lead with the search phrase people actually type ("hybrid solar
  *  inverter", "lithium battery", "BESS") + "manufacturer in India", then the
- *  brand. Keep titles ≲ 65 chars and descriptions ≲ 160 chars.
+ *  brand. Keep titles ≤ 60 chars and descriptions ≤ 155 chars (Google truncates beyond).
  * ============================================================================
  */
 export const SITE_URL = "https://www.voltra.in";
@@ -20,77 +20,80 @@ export const BRAND = "Voltra Energy";
 export const PAGES = {
   "/": {
     name: "Home",
-    title: "Voltra Energy – Lithium Battery & Hybrid Solar Inverter Manufacturer in India",
+    title: "Lithium Battery & Solar Inverter Manufacturer India | Voltra",
     description:
-      "Voltra Energy is a Make in India manufacturer of LiFePO4 lithium batteries, hybrid solar inverters (3–125 kW) and grid-scale BESS for homes, businesses and industry. 10-year warranty.",
+      "Voltra Energy makes LiFePO4 lithium batteries, hybrid solar inverters (3–125 kW) and BESS in India for homes, businesses and industry.",
   },
   "/products": {
     name: "Products",
-    title: "Solar Inverters, Lithium Batteries & BESS – All Products | Voltra Energy",
+    title: "Hybrid Inverters, Lithium Batteries & BESS | Voltra",
     description:
-      "Explore the full Voltra range: VOLT TITAN and NEXA hybrid solar inverters (3–125 kW), LiFePO4 lithium batteries for home and business, and VOLT LINK / MAX energy storage systems.",
+      "All Voltra products: VOLT TITAN and NEXA hybrid solar inverters (3–125 kW), LiFePO4 lithium batteries, and VOLT-LINK / VOLT-MAX energy storage.",
   },
   "/hybrid-inverters": {
     name: "Hybrid Inverters",
-    title: "Hybrid Solar Inverter Manufacturer in India – 3 kW to 125 kW | Voltra",
+    title: "Hybrid Solar Inverter Manufacturer India, 3–125 kW | Voltra",
     description:
-      "Hybrid solar inverters from 3 kW to 125 kW — single-phase and three-phase, IP54 to IP66, up to 98% efficiency, <10 ms backup. Made in India for homes, shops and industry.",
+      "Single- and three-phase hybrid solar inverters from 3 kW to 125 kW. IP54–IP66, up to 98% efficiency, under 10 ms backup. Made in India.",
   },
   "/lithium-batteries": {
     name: "Lithium Batteries",
-    title: "Lithium Battery Manufacturer in India – LiFePO4 for Home & Solar | Voltra",
+    title: "LiFePO4 Lithium Battery Manufacturer in India | Voltra",
     description:
-      "LiFePO4 lithium batteries for home inverters, solar and business backup — 1.28 KWH to 256 KWH, 8,000+ cycles, non-flammable, IP65. Made in India by Voltra Energy.",
+      "LiFePO4 lithium batteries for home inverters, solar and business backup. 1.28 to 256 kWh, up to 8,000+ cycles, non-flammable. Made in India.",
   },
   "/grid-scale-bess": {
     name: "Grid-Scale BESS",
-    title: "BESS Manufacturer in India – Battery Energy Storage System | Voltra",
+    title: "BESS Manufacturer in India: Battery Energy Storage | Voltra",
     description:
-      "Battery energy storage systems (BESS) from 25 KWH cabinets to MWh-scale containers for C&I, utilities and renewable developers — LFP 314 Ah cells, air and liquid cooling.",
+      "Battery energy storage systems from 25 kWh cabinets to 20 MWh containers for C&I, utilities and renewables. LFP 314 Ah cells, air or liquid cooled.",
   },
   "/energy-advisor": {
     name: "Energy Advisor",
-    title: "Inverter & Battery Size Calculator for Home – Energy Advisor | Voltra",
+    title: "Inverter & Battery Size Calculator | Voltra Energy Advisor",
     description:
-      "Answer a few questions about your load and backup needs and get a recommended Voltra hybrid inverter and lithium battery size for your home or business.",
+      "Answer a few questions about your appliances and backup needs to get the right Voltra hybrid inverter and lithium battery size for your home or business.",
   },
   "/about": {
     name: "About",
-    title: "About Voltra – Make in India Energy Storage Company | Voltra Energy",
+    title: "About Voltra: Make in India Energy Storage Company",
     description:
-      "Voltra Technologies builds lithium batteries, hybrid inverters and energy storage systems in India. Learn about our mission, gigafactory and team.",
+      "Voltra Technologies builds lithium batteries, hybrid solar inverters and energy storage systems in India. Our mission, gigafactory and team.",
   },
   "/blog": {
     name: "Blog",
-    title: "Blog – Solar, Battery & Inverter Guides | Voltra Energy",
+    title: "Solar, Lithium Battery & Inverter Guides | Voltra Blog",
     description:
       "Practical guides on hybrid inverters, lithium battery sizing, IP ratings and BESS for Indian homes and businesses, from the Voltra Energy team.",
   },
   "/contact": {
     name: "Contact",
-    title: "Contact Voltra Energy – Sales & Service Support",
+    title: "Contact Voltra Energy: Sales & Service Support",
     description:
-      "Talk to Voltra Energy. Sales: +91 74969 62203 · Service: +91 74969 64539 · info@voltra.in. 3rd Floor, Orchid Center, Golf Course Road, Sector-53, Gurugram.",
+      "Sales: +91 74969 62203. Service: +91 74969 64539. Email info@voltra.in. Orchid Center, Golf Course Road, Sector-53, Gurugram.",
   },
   "/technology": {
     name: "Technology",
-    title: "Our Technology – LiFePO4 Cells, BMS & Hybrid Inverters | Voltra Energy",
+    title: "LiFePO4 Cells, BMS & Inverter Technology | Voltra",
     description:
       "How Voltra builds safer, longer-lasting energy storage: LiFePO4 chemistry, smart BMS, hybrid inverter design and quality testing.",
   },
   "/solutions/island-mode": {
     name: "Island Mode",
-    title: "Off-Grid Solar & Battery Solutions (Island Mode) | Voltra Energy",
-    description: "Off-grid island-mode power with Voltra lithium batteries and hybrid inverters for sites with no reliable grid.",
+    title: "Off-Grid Solar & Battery Systems (Island Mode) | Voltra",
+    description:
+      "Off-grid island-mode power with Voltra lithium batteries and hybrid inverters for sites with no reliable grid supply.",
   },
   "/solutions/hybrid-mode": {
     name: "Hybrid Mode",
-    title: "Hybrid Solar + Battery Backup Solutions | Voltra Energy",
-    description: "Hybrid mode combines grid, solar and battery storage for uninterrupted, lower-cost power with Voltra systems.",
+    title: "Hybrid Solar + Battery Backup Systems | Voltra",
+    description:
+      "Hybrid mode combines grid, solar and battery storage for uninterrupted, lower-cost power with Voltra inverters and batteries.",
   },
   "/solutions/microgrid-mode": {
     name: "Microgrid Mode",
-    title: "Microgrid Energy Storage Solutions | Voltra Energy",
-    description: "Microgrid solutions that combine solar, storage and smart control for campuses, industry and communities.",
+    title: "Microgrid Energy Storage Solutions | Voltra",
+    description:
+      "Microgrid solutions combining solar, battery storage and smart control for campuses, industry and communities.",
   },
 };

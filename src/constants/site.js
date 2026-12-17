@@ -52,7 +52,7 @@ export const HERO = {
   titleLines: ["Hybrid Inverters", "Lithium Batteries"],
   titleAccent: "Built for Bharat",
   subtitle:
-    "Hybrid inverters from 3 kW to 125 kW, LiFePO4 batteries from 1.28 KWH to 256 KWH, and BESS up to 5 MWh. Made in India, built to last 25 years.",
+    "Hybrid inverters from 3 kW to 125 kW, LiFePO4 batteries from 1.28 kWh to 256 kWh, and BESS up to 20 MWh. Made in India, built to last 25 years.",
   primaryCta: { label: "Explore Products", to: ROUTES.products },
   secondaryCta: { label: "Talk to an Expert", to: ROUTES.contact },
   warranty: ["10-Year Warranty", "25-Year Design Life"],
@@ -62,8 +62,8 @@ export const HERO = {
 /** Phrases cycled across the moving ticker ribbon under the hero. */
 export const MARQUEE_ITEMS = [
   "Hybrid inverters · 3 kW to 125 kW",
-  "LiFePO4 batteries · 1.28 KWH to 256 KWH",
-  "Energy storage systems · 25 KWH to 5 MWh",
+  "LiFePO4 batteries · 1.28 kWh to 256 kWh",
+  "Energy storage systems · 25 kWh to 20 MWh",
   "25-year design life",
   "10-year warranty",
   "8,000+ cycle life",
@@ -74,7 +74,7 @@ export const ABOUT = {
   eyebrow: "About Voltra",
   title: "Shaping India's energy future with indigenized hybrid technology.",
   body:
-    "Voltra designs and manufactures hybrid inverters, LiFePO4 batteries and energy storage systems in India. From a 1.28 KWH home battery to a 5 MWh grid-scale BESS, every product is built for Indian grids, Indian heat and 25 years of reliable power.",
+    "Voltra designs and manufactures hybrid inverters, LiFePO4 batteries and energy storage systems in India. From a 1.28 kWh home battery to a 20 MWh grid-scale BESS, every product is built for Indian grids, Indian heat and 25 years of reliable power.",
   cta: { label: "Learn More", to: ROUTES.about },
 };
 
@@ -113,10 +113,10 @@ const LVW_16S = {
   id: "volt-lvw-16s",
   brand: "VOLT",
   name: "LVW 16S",
-  capacities: "5.12 KWH",
+  capacities: "5.12 kWh",
   image: "/voltra/products/lvw-16s.webp",
   description:
-    "Wall-mounted 51.2 V LiFePO4 battery with 100 Ah / 5.12 KWH of usable storage for home and small-commercial backup.",
+    "Wall-mounted 51.2 V LiFePO4 battery with 100 Ah / 5.12 kWh of usable storage for home and small-commercial backup.",
   features: [
     { title: "51.2 V · 100 Ah", detail: "5,120 Wh nominal energy" },
     { title: "Fast Charge / Discharge", detail: "100 A discharge, 50 A charge" },
@@ -441,8 +441,8 @@ const VOLT_MAX = {
   ],
   specs: [
     { label: "Cell type", value: "LFP 314 Ah prismatic" },
-    { label: "PACK", value: "52.24 KWH / 1P52S" },
-    { label: "Battery system", value: "5,015 KWH" },
+    { label: "PACK", value: "52.24 kWh / 1P52S" },
+    { label: "Battery system", value: "5,015 kWh" },
     { label: "Voltage range", value: "1,165 – 1,498 Vdc" },
     { label: "Rated voltage", value: "1,331.2 Vdc" },
     { label: "Rated power", value: "2.5 MW" },
@@ -476,7 +476,7 @@ const HVS_16S = {
   brand: "VOLT",
   name: "HVS 16S",
   badge: "OPEN RACK",
-  capacities: "5.12 KWH / module",
+  capacities: "5.12 kWh / module",
   image: "/voltra/figma/hv-hvs-16s.webp",
   description: "51.2 V · 100 Ah LFP battery module for open-rack high-voltage strings — up to 16 modules in series, paired with VOLT TITAN HV inverters.",
   features: [
@@ -486,7 +486,7 @@ const HVS_16S = {
   ],
   specs: [
     { label: "Module", value: "51.2 V · 100 Ah LFP" },
-    { label: "Module energy", value: "5.12 KWH" },
+    { label: "Module energy", value: "5.12 kWh" },
     { label: "String", value: "Up to 16 in series" },
     { label: "System voltage", value: "Up to 1000 V DC" },
     { label: "Cycle life", value: "6,000+" },
@@ -502,7 +502,7 @@ const HVS_16S_PRO = {
   brand: "VOLT",
   name: "HVS 16S Pro",
   badge: "TOWER",
-  capacities: "30.72 – 51.2 KWH",
+  capacities: "30.72 – 51.2 kWh",
   image: "/voltra/figma/hv-hvs-16s-pro.webp",
   description: "Ready-to-install high-voltage battery tower with BMU and smart BMS — a complete HV system for villas, farms and small C&I sites.",
   features: [
@@ -512,7 +512,7 @@ const HVS_16S_PRO = {
   ],
   specs: [
     { label: "Modules", value: "6 / 7 / 8 / 10" },
-    { label: "System energy", value: "30.72 – 51.2 KWH" },
+    { label: "System energy", value: "30.72 – 51.2 kWh" },
     { label: "Nominal voltage", value: "256 – 512 V" },
     { label: "Max. output power", value: "30.72 – 51.2 kW" },
     { label: "Cell type", value: "100 Ah LFP" },
@@ -528,9 +528,9 @@ const LINK_261 = {
   brand: "VOLT",
   name: "LINK 261",
   badge: "IP55",
-  capacities: "261 KWH",
+  capacities: "261 kWh",
   image: "/voltra/figma/hv-link-261.webp",
-  description: "All-in-one liquid-cooled ESS cabinet with pack-level liquid cooling that holds cell temperature difference within 3°C — 125 kW / 261 KWH on a 1.4 m² footprint.",
+  description: "All-in-one liquid-cooled ESS cabinet with pack-level liquid cooling that holds cell temperature difference within 3°C — 125 kW / 261 kWh on a 1.4 m² footprint.",
   features: [
     { title: "Compact", detail: "1.4 m² footprint, fast installation" },
     { title: "Long Cycle Life", detail: "Over 8,000 cycles" },
@@ -538,7 +538,7 @@ const LINK_261 = {
   ],
   specs: [
     { label: "Cell type", value: "LFP 314 Ah" },
-    { label: "System configuration", value: "261 KWH / 1P260S" },
+    { label: "System configuration", value: "261 kWh / 1P260S" },
     { label: "Rated DC voltage", value: "832 V" },
     { label: "DC voltage range", value: "728 ~ 936 V" },
     { label: "Rated output power", value: "125 kW" },
@@ -560,7 +560,7 @@ const LINK_AIR = withImg(productsByKey("containerized")[1], "/voltra/figma/home-
 
 // Full ESS range — BESS page and the /products catalogue.
 export const HIGH_VOLTAGE_PRODUCTS = {
-  title: "Energy Storage Systems · 25 KWH to 20 MWh",
+  title: "Energy Storage Systems · 25 kWh to 20 MWh",
   subtitle: "Modular storage for C&I and utility projects.",
   products: [HVC, HVS_16S, HVS_16S_PRO, LINK, LINK_AIR, LINK_261, VOLT_MAX].filter(Boolean),
 };
@@ -608,7 +608,7 @@ export const OFFERINGS = {
       label: "Batteries",
       title: "Lithium-ion Batteries",
       body:
-        "Safe LFP wall-mount and stackable batteries from 1.25 KWH — 8,000+ cycles, 15-year design life, smart BMS.",
+        "Safe LFP wall-mount and stackable batteries from 1.25 kWh — 8,000+ cycles, 15-year design life, smart BMS.",
     },
     {
       id: "grids",
@@ -632,7 +632,7 @@ export const WHY_VOLTRA = {
     },
     {
       id: "efficiency",
-      title: "94% Efficiency",
+      title: "94% Round-Trip Efficiency",
       body:
         "Optimized cell-to-pack design delivers industry-leading round-trip efficiency with 95% depth of discharge.",
     },
@@ -722,13 +722,13 @@ export const ABOUT_PAGE = {
     eyebrow: "About Voltra",
     title: "Energy reliability, made in India",
     body:
-      "From homes and shops to factories and solar farms, Voltra delivers complete energy storage: 3–125 kW inverters, 1.28–256 KWH batteries and 25 KWH–5 MWh BESS, all backed by a 10-year warranty.",
+      "From homes and shops to factories and solar farms, Voltra delivers complete energy storage: 3–125 kW inverters, 1.28–256 kWh batteries and 25 kWh–20 MWh BESS, all backed by a 10-year warranty.",
     cta: { label: "Learn More", to: ROUTES.products },
   },
   stats: [
     { value: "15+", label: "States across India" },
     { value: "8,000+", label: "Cycle life @ 25°C" },
-    { value: "5 MWh", label: "Max BESS capacity" },
+    { value: "20 MWh", label: "Max BESS capacity" },
     { value: "25 yrs", label: "Design life" },
   ],
   mission: {
@@ -853,17 +853,17 @@ export const LITHIUM_PAGE = {
     eyebrow: "Li-ion Batteries",
     title: "LiFePO4 lithium batteries — safe, long-life storage for every Indian home and business.",
     subtitle:
-      "From 1.28 KWH wall-mount units to 256 KWH stackable towers — Voltra Li-ion batteries store solar by day and power your loads by night.",
+      "From 1.28 kWh wall-mount units to 256 kWh stackable towers — Voltra Li-ion batteries store solar by day and power your loads by night.",
   },
   why: {
     eyebrow: "Why LFP",
     title: "The safest Li-ion chemistry, engineered for India.",
     body:
-      "Voltra LiFePO4 batteries are non-flammable, heat-stable and rated for 8,000+ cycles. Scale from a 1.28 KWH home unit to 256 KWH by connecting up to 16 batteries in parallel.",
+      "Voltra LiFePO4 batteries are non-flammable, heat-stable and rated for 8,000+ cycles. Scale from a 1.28 kWh home unit to 256 kWh by connecting up to 16 batteries in parallel.",
     chips: [
       { label: "Non-flammable" },
       { label: "12.8 – 51.2 V" },
-      { label: "1.28 – 256 KWH", active: true },
+      { label: "1.28 – 256 kWh", active: true },
       { label: "8,000+ cycles" },
       { label: "97%+ efficiency" },
       { label: "IP65" },
@@ -873,7 +873,7 @@ export const LITHIUM_PAGE = {
   },
   range: {
     eyebrow: "Product range",
-    title: "Modular capacity from 1.28 KWH to 256 KWH.",
+    title: "Modular capacity from 1.28 kWh to 256 kWh.",
     products: RESIDENTIAL_BATTERIES,
   },
   features: {
@@ -884,7 +884,7 @@ export const LITHIUM_PAGE = {
       { icon: "flame", title: "Non-flammable LFP", body: "Lithium Iron Phosphate stays thermally stable — no thermal runaway, even in Indian heat." },
       { icon: "battery-charging", title: "8,000+ Cycles", body: "A 15-year design life with 8,000+ deep cycles at 25°C." },
       { icon: "cpu", title: "Smart BMS", body: "Multi-layer BMS balances every cell and guards against over/under-voltage." },
-      { icon: "layers", title: "Stackable", body: "Modular towers scale from 2.5 KWH to 40 KWH as your needs grow." },
+      { icon: "layers", title: "Stackable", body: "Modular towers scale from 2.5 kWh to 40 kWh as your needs grow." },
       { icon: "cloud", title: "Cloud + App", body: "Live monitoring, alerts and remote firmware updates from the Voltra app." },
       { icon: "badge-check", title: "Certified Safe", body: "IEC 62619 / UL 1973 tested with IP65 outdoor-rated enclosures." },
     ],
@@ -900,7 +900,7 @@ export const LITHIUM_PAGE = {
     },
     {
       q: "Which lithium battery capacity do I need for my home or solar system?",
-      a: "Work out the load you want to back up and for how many hours. Voltra batteries start at 1.28 KWH and scale to 256 KWH by connecting up to 16 batteries in parallel, so you can start small and add capacity later. Our Energy Advisor and inverter & battery sizing guide walk you through it.",
+      a: "Work out the load you want to back up and for how many hours. Voltra batteries start at 1.28 kWh and scale to 256 kWh by connecting up to 16 batteries in parallel, so you can start small and add capacity later. Our Energy Advisor and inverter & battery sizing guide walk you through it.",
     },
     {
       q: "How long does a Voltra lithium battery last?",
@@ -931,11 +931,11 @@ export const BESS_PAGE = {
   },
   why: {
     eyebrow: "VOLT-LINK platform",
-    title: "25 KWH to 5 MWh: one modular platform.",
+    title: "25 kWh to 5 MWh: one modular platform.",
     body:
       "Volt-Link brings LFP batteries, PCS, BMS, EMS, cooling and fire safety into one cabinet. Start small, add cabinets as you grow, and run C&I or utility projects up to 5 MWh.",
     chips: [
-      { label: "25 KWH – 5 MWh", active: true },
+      { label: "25 kWh – 5 MWh", active: true },
       { label: "LFP 314 Ah cells" },
       { label: "8,000+ cycles" },
       { label: "Air & liquid cooling" },
@@ -965,7 +965,7 @@ export const BESS_PAGE = {
     },
     {
       q: "What sizes of BESS does Voltra make?",
-      a: "Voltra BESS starts with 25 KWH cabinets and scales to MWh-scale containers by adding units, covering commercial & industrial sites, utilities and renewable developers on one modular platform.",
+      a: "Voltra BESS starts with 25 kWh cabinets and scales to MWh-scale containers by adding units, covering commercial & industrial sites, utilities and renewable developers on one modular platform.",
     },
     {
       q: "Can a BESS replace a diesel generator?",
@@ -1014,7 +1014,7 @@ export const BLOG_PAGE = {
         slug: "inverter-battery-sizing-guide",
         imageKey: "thumb1",
         date: "02 Jun 2026",
-        title: "Inverter and Battery Sizing Guide — Choosing the Right kW and KWH",
+        title: "Inverter and Battery Sizing Guide — Choosing the Right kW and kWh",
         excerpt:
           "The most common mistake in backup power planning isn't the brand — it's the size. Here's the actual math to size a hybrid inverter and battery with confidence.",
         tags: ["Sizing", "Residential", "How-to"],
@@ -1268,27 +1268,27 @@ export const ENERGY_ADVISOR = {
         id: "battery",
         label: "Battery",
         title: "Lithium Batteries",
-        series: "LVW · LV · LVS · up to 256 KWH",
+        series: "LVW · LV · LVS · up to 256 kWh",
         body: [
           "Voltra packs use LiFePO₄ (lithium iron phosphate) cells — the safest lithium chemistry available. They tolerate high temperatures without thermal runaway, and hold over 80% of their original capacity after thousands of full cycles.",
           "Every pack ships with a smart BMS that balances cells, tracks state-of-charge to within 2%, and reports live health over Bluetooth — so you know exactly what your storage is doing.",
         ],
         cta: { label: "Explore Batteries", to: ROUTES.lithiumBatteries },
-        columns: ["Model", "Voltage", "KWH", "Cycles", "Best For"],
+        columns: ["Model", "Voltage", "kWh", "Cycles", "Best For"],
         rows: [
-          ["LVW 4S", "12.8 V", "1.25 KWH", "3,500+", "Small backup"],
-          ["LVW 8S", "25.6 V", "2.56 KWH", "3,500+", "Home"],
-          ["LVW 16S", "51.2 V", "5.12 KWH", "6,000+", "Home / shop"],
-          ["LV200", "51.2 V", "10.24 KWH", "6,000+", "Large home"],
-          ["LV314", "51.2 V", "16.07 KWH", "8,000+", "Small commercial"],
-          ["LVS", "51.2 V", "5.1 – 20.5 KWH", "6,000+", "Stackable tower"],
+          ["LVW 4S", "12.8 V", "1.25 kWh", "3,500+", "Small backup"],
+          ["LVW 8S", "25.6 V", "2.56 kWh", "3,500+", "Home"],
+          ["LVW 16S", "51.2 V", "5.12 kWh", "6,000+", "Home / shop"],
+          ["LV200", "51.2 V", "10.24 kWh", "6,000+", "Large home"],
+          ["LV314", "51.2 V", "16.07 kWh", "8,000+", "Small commercial"],
+          ["LVS", "51.2 V", "5.1 – 20.5 kWh", "6,000+", "Stackable tower"],
         ],
       },
       {
         id: "grids",
         label: "Grids",
         title: "Grid-Scale BESS",
-        series: "VOLT-HVC · VOLT-LINK · 25 KWH – 5 MWh",
+        series: "VOLT-HVC · VOLT-LINK · VOLT-MAX · 25 kWh – 20 MWh",
         body: [
           "Grid-scale Battery Energy Storage Systems store surplus renewable generation and release it when demand peaks — smoothing the duck curve and cutting reliance on diesel peaker plants.",
           "Voltra cabinets ship pre-integrated with PCS, EMS and fire suppression, and scale in parallel from a modular HVC rack to multi-megawatt liquid-cooled farms.",
@@ -1296,9 +1296,9 @@ export const ENERGY_ADVISOR = {
         cta: { label: "Explore BESS", to: ROUTES.gridBess },
         columns: ["Model", "Capacity", "PCS", "Cooling", "Cycles", "Best For"],
         rows: [
-          ["VOLT-HVC", "30.7 – 51.2 KWH", "—", "Natural", "6,000+", "C&I rack"],
-          ["VOLT-LINK AIR", "112 – 964 KWH", "125 kW", "Air", "8,000+", "Commercial"],
-          ["VOLT-LINK", "418 – 1,672 KWH", "200 kW", "Liquid", "8,000+", "Utility / grid"],
+          ["VOLT-HVC", "30.7 – 51.2 kWh", "—", "Natural", "6,000+", "C&I rack"],
+          ["VOLT-LINK AIR", "112 – 964 kWh", "125 kW", "Air", "8,000+", "Commercial"],
+          ["VOLT-LINK", "418 – 1,672 kWh", "200 kW", "Liquid", "8,000+", "Utility / grid"],
         ],
       },
     ],
@@ -1316,7 +1316,7 @@ export const ENERGY_ADVISOR = {
 export const CONTACT_PAGE = {
   hero: {
     eyebrow: "Contact Voltra",
-    title: "Let's power a better tomorrow, together.",
+    title: "Contact Voltra Energy for sales and service support.",
     subtitle:
       "Reach out for partnerships, project quotes or technical questions — our team responds within one business day.",
     cta: { label: "Contact Us", to: "#contact-form" },

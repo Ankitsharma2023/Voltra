@@ -16,7 +16,7 @@ export default function VoltHvcTable() {
   const specifications = [
     { 
       label: "Battery Module", 
-      values: ["", "HVC05 [5.12 KWH]", "HVC05 [5.12 KWH]", "HVC05 [5.12 KWH]", "HVC05 [5.12 KWH]"] 
+      values: ["", "HVC05 [5.12 kWh]", "HVC05 [5.12 kWh]", "HVC05 [5.12 kWh]", "HVC05 [5.12 kWh]"] 
     },
     { 
       label: "Cell Type", 
