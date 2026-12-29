@@ -138,7 +138,7 @@ const Contact: React.FC = () => {
                 <path d="M20 15.5C18.8 15.5 17.5 15.3 16.4 14.9C16.1 14.8 15.7 14.9 15.5 15.1L13.2 17.4C10.4 15.9 8 13.6 6.6 10.8L8.9 8.5C9.1 8.3 9.2 7.9 9.1 7.6C8.7 6.5 8.5 5.2 8.5 4C8.5 3.5 8 3 7.5 3H4C3.5 3 3 3.5 3 4C3 13.4 10.6 21 20 21C20.5 21 21 20.5 21 20V16.5C21 16 20.5 15.5 20 15.5Z"/>
               </svg>
             </div>
-            <span className="text-gray-800 text-lg">+91 99929 29203</span>
+            <span className="text-gray-800 text-lg">+91 74969 64539</span>
           </div>
           
           <div className="flex items-center gap-6">
