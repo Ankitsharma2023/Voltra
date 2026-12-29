@@ -1,5 +1,5 @@
 {
-  "cleanUrls": true,
+  "cleanUrls": false,
   "trailingSlash": false,
   "redirects": [
     { "source": "/grid-scale-bess/volt-hvs-16s-pro", "destination": "/grid-scale-bess/volt-hvc", "permanent": true },
