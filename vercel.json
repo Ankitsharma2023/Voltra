@@ -1,4 +1,11 @@
 {
+  "cleanUrls": true,
   "trailingSlash": false,
-  "rewrites": [{ "source": "/(.*)", "destination": "/" }]
+  "redirects": [
+    { "source": "/grid-scale-bess/volt-hvs-16s-pro", "destination": "/grid-scale-bess/volt-hvc", "permanent": true },
+    { "source": "/grid-scale-bess/volt-hvs-16s", "destination": "/grid-scale-bess/volt-hvc", "permanent": true },
+    { "source": "/blog/bess-himachal-grid-case-study", "destination": "/projects/pangi-valley-himachal-pradesh-bess", "permanent": true },
+    { "source": "/product", "destination": "/products", "permanent": true },
+    { "source": "/voltra-brochure.pdf", "destination": "/files/voltra-brochure-december-2026.pdf", "permanent": true }
+  ]
 }

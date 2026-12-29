@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/seo-pages.mjs",
+    "build": "rm -rf dist && cp -R site dist",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:react": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/seo-pages.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.477.0",
